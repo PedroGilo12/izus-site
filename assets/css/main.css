@@ -4165,3 +4165,7 @@ input, select, textarea {
 	#banner .content .image:before, #banner .content .image:after {
 		display: none;
 	}
+
+	#banner:after {
+		background-image: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7));
+	}
