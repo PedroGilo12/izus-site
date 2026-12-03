@@ -4179,3 +4179,8 @@ input, select, textarea {
 	#banner strong {
 		font-weight: 700;
 	}
+
+	#five a,
+	#five a:hover {
+		color: #000000 !important;
+	}
